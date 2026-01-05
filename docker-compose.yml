@@ -1,0 +1,7 @@
+version: '3'
+services:
+  dadosfera-pipeline:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./dashboard.html:/app/dashboard.html

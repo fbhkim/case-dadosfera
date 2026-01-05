@@ -1,0 +1,801 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+cust_0,unique_0,80948,Belo Horizonte,RJ
+cust_1,unique_1,96915,Rio de Janeiro,PR
+cust_2,unique_2,75053,Curitiba,SP
+cust_3,unique_3,70388,Belo Horizonte,MG
+cust_4,unique_4,97573,Rio de Janeiro,SP
+cust_5,unique_5,91631,Belo Horizonte,RJ
+cust_6,unique_6,73001,Sao Paulo,RJ
+cust_7,unique_7,70292,Sao Paulo,SP
+cust_8,unique_8,47062,Curitiba,MG
+cust_9,unique_9,15511,Belo Horizonte,RJ
+cust_10,unique_10,60509,Sao Paulo,MG
+cust_11,unique_11,21646,Rio de Janeiro,MG
+cust_12,unique_12,67630,Belo Horizonte,PR
+cust_13,unique_13,49454,Curitiba,MG
+cust_14,unique_14,35571,Belo Horizonte,PR
+cust_15,unique_15,16246,Sao Paulo,PR
+cust_16,unique_16,23193,Curitiba,PR
+cust_17,unique_17,30616,Rio de Janeiro,PR
+cust_18,unique_18,66738,Curitiba,PR
+cust_19,unique_19,90658,Curitiba,PR
+cust_20,unique_20,99518,Sao Paulo,RJ
+cust_21,unique_21,37806,Curitiba,RJ
+cust_22,unique_22,67751,Rio de Janeiro,SP
+cust_23,unique_23,95082,Curitiba,MG
+cust_24,unique_24,56644,Curitiba,SP
+cust_25,unique_25,24976,Rio de Janeiro,MG
+cust_26,unique_26,21037,Rio de Janeiro,RJ
+cust_27,unique_27,41071,Rio de Janeiro,RJ
+cust_28,unique_28,65116,Curitiba,RJ
+cust_29,unique_29,86261,Belo Horizonte,SP
+cust_30,unique_30,78404,Rio de Janeiro,RJ
+cust_31,unique_31,90317,Rio de Janeiro,RJ
+cust_32,unique_32,47379,Rio de Janeiro,PR
+cust_33,unique_33,41290,Sao Paulo,RJ
+cust_34,unique_34,98333,Sao Paulo,RJ
+cust_35,unique_35,89015,Curitiba,RJ
+cust_36,unique_36,12463,Belo Horizonte,SP
+cust_37,unique_37,73789,Sao Paulo,PR
+cust_38,unique_38,69819,Sao Paulo,MG
+cust_39,unique_39,43330,Sao Paulo,SP
+cust_40,unique_40,55918,Curitiba,RJ
+cust_41,unique_41,62828,Belo Horizonte,PR
+cust_42,unique_42,19315,Curitiba,PR
+cust_43,unique_43,53151,Belo Horizonte,SP
+cust_44,unique_44,90057,Sao Paulo,MG
+cust_45,unique_45,29058,Curitiba,RJ
+cust_46,unique_46,22145,Belo Horizonte,MG
+cust_47,unique_47,30366,Belo Horizonte,RJ
+cust_48,unique_48,53061,Rio de Janeiro,PR
+cust_49,unique_49,39133,Sao Paulo,PR
+cust_50,unique_50,48482,Rio de Janeiro,RJ
+cust_51,unique_51,54438,Rio de Janeiro,MG
+cust_52,unique_52,25214,Belo Horizonte,MG
+cust_53,unique_53,43754,Rio de Janeiro,RJ
+cust_54,unique_54,59136,Rio de Janeiro,SP
+cust_55,unique_55,34529,Sao Paulo,PR
+cust_56,unique_56,64440,Sao Paulo,SP
+cust_57,unique_57,85978,Belo Horizonte,MG
+cust_58,unique_58,51107,Belo Horizonte,MG
+cust_59,unique_59,64859,Curitiba,SP
+cust_60,unique_60,91490,Belo Horizonte,RJ
+cust_61,unique_61,78024,Sao Paulo,SP
+cust_62,unique_62,11298,Belo Horizonte,PR
+cust_63,unique_63,81788,Sao Paulo,PR
+cust_64,unique_64,99276,Rio de Janeiro,SP
+cust_65,unique_65,66357,Rio de Janeiro,MG
+cust_66,unique_66,94924,Sao Paulo,MG
+cust_67,unique_67,17846,Curitiba,MG
+cust_68,unique_68,68233,Curitiba,SP
+cust_69,unique_69,56936,Rio de Janeiro,SP
+cust_70,unique_70,51572,Belo Horizonte,RJ
+cust_71,unique_71,71765,Curitiba,MG
+cust_72,unique_72,12371,Rio de Janeiro,SP
+cust_73,unique_73,83340,Sao Paulo,SP
+cust_74,unique_74,44163,Belo Horizonte,RJ
+cust_75,unique_75,92497,Rio de Janeiro,PR
+cust_76,unique_76,18281,Curitiba,SP
+cust_77,unique_77,57083,Curitiba,PR
+cust_78,unique_78,10120,Belo Horizonte,PR
+cust_79,unique_79,72725,Sao Paulo,PR
+cust_80,unique_80,67939,Belo Horizonte,MG
+cust_81,unique_81,53068,Curitiba,MG
+cust_82,unique_82,49480,Belo Horizonte,RJ
+cust_83,unique_83,41028,Curitiba,PR
+cust_84,unique_84,71672,Curitiba,PR
+cust_85,unique_85,60906,Sao Paulo,SP
+cust_86,unique_86,61933,Curitiba,PR
+cust_87,unique_87,57662,Rio de Janeiro,MG
+cust_88,unique_88,66414,Belo Horizonte,PR
+cust_89,unique_89,90229,Belo Horizonte,MG
+cust_90,unique_90,94333,Curitiba,SP
+cust_91,unique_91,41915,Belo Horizonte,RJ
+cust_92,unique_92,99551,Belo Horizonte,RJ
+cust_93,unique_93,62067,Belo Horizonte,MG
+cust_94,unique_94,71679,Curitiba,MG
+cust_95,unique_95,41150,Sao Paulo,SP
+cust_96,unique_96,12432,Rio de Janeiro,MG
+cust_97,unique_97,87852,Curitiba,PR
+cust_98,unique_98,64809,Sao Paulo,SP
+cust_99,unique_99,39000,Belo Horizonte,PR
+cust_100,unique_100,89375,Sao Paulo,MG
+cust_101,unique_101,93789,Sao Paulo,MG
+cust_102,unique_102,60687,Rio de Janeiro,MG
+cust_103,unique_103,10222,Belo Horizonte,PR
+cust_104,unique_104,63321,Curitiba,MG
+cust_105,unique_105,16788,Sao Paulo,RJ
+cust_106,unique_106,84398,Sao Paulo,PR
+cust_107,unique_107,77276,Sao Paulo,RJ
+cust_108,unique_108,92278,Belo Horizonte,MG
+cust_109,unique_109,55711,Sao Paulo,SP
+cust_110,unique_110,74475,Sao Paulo,SP
+cust_111,unique_111,22802,Curitiba,PR
+cust_112,unique_112,62510,Rio de Janeiro,RJ
+cust_113,unique_113,48517,Curitiba,PR
+cust_114,unique_114,72381,Sao Paulo,PR
+cust_115,unique_115,18065,Rio de Janeiro,PR
+cust_116,unique_116,52318,Belo Horizonte,SP
+cust_117,unique_117,32412,Rio de Janeiro,SP
+cust_118,unique_118,34849,Rio de Janeiro,MG
+cust_119,unique_119,89850,Rio de Janeiro,PR
+cust_120,unique_120,52445,Sao Paulo,SP
+cust_121,unique_121,46173,Sao Paulo,MG
+cust_122,unique_122,70738,Rio de Janeiro,RJ
+cust_123,unique_123,53939,Curitiba,PR
+cust_124,unique_124,22695,Sao Paulo,RJ
+cust_125,unique_125,49900,Belo Horizonte,PR
+cust_126,unique_126,68750,Curitiba,SP
+cust_127,unique_127,59334,Rio de Janeiro,MG
+cust_128,unique_128,31838,Curitiba,PR
+cust_129,unique_129,88138,Belo Horizonte,SP
+cust_130,unique_130,18690,Curitiba,SP
+cust_131,unique_131,33472,Curitiba,PR
+cust_132,unique_132,65361,Rio de Janeiro,RJ
+cust_133,unique_133,66228,Rio de Janeiro,RJ
+cust_134,unique_134,44624,Belo Horizonte,RJ
+cust_135,unique_135,16324,Sao Paulo,RJ
+cust_136,unique_136,54921,Rio de Janeiro,MG
+cust_137,unique_137,26216,Belo Horizonte,RJ
+cust_138,unique_138,91009,Curitiba,RJ
+cust_139,unique_139,24049,Sao Paulo,MG
+cust_140,unique_140,88141,Belo Horizonte,SP
+cust_141,unique_141,81090,Rio de Janeiro,SP
+cust_142,unique_142,21310,Rio de Janeiro,RJ
+cust_143,unique_143,52230,Belo Horizonte,SP
+cust_144,unique_144,51439,Belo Horizonte,SP
+cust_145,unique_145,71075,Belo Horizonte,SP
+cust_146,unique_146,29891,Rio de Janeiro,PR
+cust_147,unique_147,17497,Sao Paulo,RJ
+cust_148,unique_148,31011,Belo Horizonte,SP
+cust_149,unique_149,44674,Rio de Janeiro,SP
+cust_150,unique_150,52418,Sao Paulo,MG
+cust_151,unique_151,80158,Curitiba,PR
+cust_152,unique_152,11844,Belo Horizonte,SP
+cust_153,unique_153,56018,Rio de Janeiro,PR
+cust_154,unique_154,88089,Rio de Janeiro,PR
+cust_155,unique_155,10176,Belo Horizonte,PR
+cust_156,unique_156,90042,Sao Paulo,RJ
+cust_157,unique_157,21182,Belo Horizonte,SP
+cust_158,unique_158,46667,Rio de Janeiro,SP
+cust_159,unique_159,65601,Belo Horizonte,SP
+cust_160,unique_160,61936,Belo Horizonte,SP
+cust_161,unique_161,20685,Sao Paulo,PR
+cust_162,unique_162,71379,Belo Horizonte,SP
+cust_163,unique_163,41949,Rio de Janeiro,MG
+cust_164,unique_164,76508,Belo Horizonte,PR
+cust_165,unique_165,76119,Curitiba,RJ
+cust_166,unique_166,15362,Sao Paulo,PR
+cust_167,unique_167,82176,Curitiba,SP
+cust_168,unique_168,76953,Belo Horizonte,RJ
+cust_169,unique_169,66733,Sao Paulo,RJ
+cust_170,unique_170,51680,Curitiba,MG
+cust_171,unique_171,24024,Belo Horizonte,RJ
+cust_172,unique_172,68459,Belo Horizonte,SP
+cust_173,unique_173,13383,Rio de Janeiro,MG
+cust_174,unique_174,95799,Rio de Janeiro,RJ
+cust_175,unique_175,48855,Belo Horizonte,SP
+cust_176,unique_176,80508,Belo Horizonte,MG
+cust_177,unique_177,63748,Rio de Janeiro,MG
+cust_178,unique_178,39085,Rio de Janeiro,PR
+cust_179,unique_179,18570,Rio de Janeiro,SP
+cust_180,unique_180,77949,Curitiba,SP
+cust_181,unique_181,53488,Sao Paulo,MG
+cust_182,unique_182,20695,Belo Horizonte,PR
+cust_183,unique_183,27306,Curitiba,MG
+cust_184,unique_184,42776,Belo Horizonte,MG
+cust_185,unique_185,60641,Curitiba,RJ
+cust_186,unique_186,45606,Sao Paulo,SP
+cust_187,unique_187,37818,Rio de Janeiro,MG
+cust_188,unique_188,35093,Rio de Janeiro,MG
+cust_189,unique_189,85305,Sao Paulo,PR
+cust_190,unique_190,70607,Belo Horizonte,PR
+cust_191,unique_191,52770,Sao Paulo,PR
+cust_192,unique_192,99645,Belo Horizonte,SP
+cust_193,unique_193,64594,Rio de Janeiro,RJ
+cust_194,unique_194,78031,Belo Horizonte,PR
+cust_195,unique_195,49071,Curitiba,PR
+cust_196,unique_196,22143,Sao Paulo,MG
+cust_197,unique_197,15429,Curitiba,MG
+cust_198,unique_198,75972,Belo Horizonte,RJ
+cust_199,unique_199,19142,Belo Horizonte,SP
+cust_200,unique_200,39865,Rio de Janeiro,RJ
+cust_201,unique_201,39390,Rio de Janeiro,SP
+cust_202,unique_202,83693,Rio de Janeiro,PR
+cust_203,unique_203,77865,Sao Paulo,PR
+cust_204,unique_204,12609,Rio de Janeiro,MG
+cust_205,unique_205,26998,Belo Horizonte,PR
+cust_206,unique_206,79931,Sao Paulo,SP
+cust_207,unique_207,28674,Belo Horizonte,MG
+cust_208,unique_208,90618,Belo Horizonte,SP
+cust_209,unique_209,70878,Curitiba,RJ
+cust_210,unique_210,12358,Rio de Janeiro,RJ
+cust_211,unique_211,51908,Belo Horizonte,PR
+cust_212,unique_212,37133,Sao Paulo,MG
+cust_213,unique_213,67945,Curitiba,RJ
+cust_214,unique_214,60845,Curitiba,PR
+cust_215,unique_215,13466,Sao Paulo,RJ
+cust_216,unique_216,89316,Rio de Janeiro,PR
+cust_217,unique_217,11900,Rio de Janeiro,RJ
+cust_218,unique_218,72363,Sao Paulo,SP
+cust_219,unique_219,13024,Belo Horizonte,RJ
+cust_220,unique_220,86743,Belo Horizonte,RJ
+cust_221,unique_221,41837,Belo Horizonte,MG
+cust_222,unique_222,40064,Sao Paulo,PR
+cust_223,unique_223,20523,Curitiba,RJ
+cust_224,unique_224,38543,Belo Horizonte,SP
+cust_225,unique_225,39155,Curitiba,SP
+cust_226,unique_226,88133,Curitiba,RJ
+cust_227,unique_227,87785,Sao Paulo,SP
+cust_228,unique_228,40766,Curitiba,SP
+cust_229,unique_229,46903,Curitiba,MG
+cust_230,unique_230,22633,Sao Paulo,MG
+cust_231,unique_231,84070,Curitiba,RJ
+cust_232,unique_232,84044,Rio de Janeiro,PR
+cust_233,unique_233,17194,Sao Paulo,PR
+cust_234,unique_234,79263,Rio de Janeiro,RJ
+cust_235,unique_235,51876,Rio de Janeiro,RJ
+cust_236,unique_236,60759,Belo Horizonte,PR
+cust_237,unique_237,42788,Rio de Janeiro,MG
+cust_238,unique_238,12788,Curitiba,PR
+cust_239,unique_239,69020,Belo Horizonte,SP
+cust_240,unique_240,41402,Curitiba,PR
+cust_241,unique_241,13141,Curitiba,PR
+cust_242,unique_242,30209,Belo Horizonte,MG
+cust_243,unique_243,63845,Sao Paulo,PR
+cust_244,unique_244,95057,Sao Paulo,RJ
+cust_245,unique_245,71554,Belo Horizonte,RJ
+cust_246,unique_246,21034,Belo Horizonte,MG
+cust_247,unique_247,62143,Rio de Janeiro,MG
+cust_248,unique_248,33558,Curitiba,MG
+cust_249,unique_249,32566,Sao Paulo,MG
+cust_250,unique_250,56212,Rio de Janeiro,PR
+cust_251,unique_251,47176,Curitiba,MG
+cust_252,unique_252,52012,Rio de Janeiro,MG
+cust_253,unique_253,83964,Belo Horizonte,SP
+cust_254,unique_254,91837,Belo Horizonte,RJ
+cust_255,unique_255,29463,Curitiba,SP
+cust_256,unique_256,72394,Belo Horizonte,MG
+cust_257,unique_257,90169,Curitiba,SP
+cust_258,unique_258,18201,Belo Horizonte,PR
+cust_259,unique_259,65635,Curitiba,MG
+cust_260,unique_260,38826,Rio de Janeiro,PR
+cust_261,unique_261,49816,Sao Paulo,RJ
+cust_262,unique_262,24121,Curitiba,MG
+cust_263,unique_263,15447,Sao Paulo,MG
+cust_264,unique_264,66852,Curitiba,RJ
+cust_265,unique_265,43175,Sao Paulo,RJ
+cust_266,unique_266,31790,Sao Paulo,MG
+cust_267,unique_267,89524,Rio de Janeiro,MG
+cust_268,unique_268,21709,Rio de Janeiro,RJ
+cust_269,unique_269,86898,Rio de Janeiro,PR
+cust_270,unique_270,23520,Sao Paulo,MG
+cust_271,unique_271,71056,Rio de Janeiro,RJ
+cust_272,unique_272,71698,Sao Paulo,SP
+cust_273,unique_273,51371,Belo Horizonte,RJ
+cust_274,unique_274,41641,Belo Horizonte,RJ
+cust_275,unique_275,30225,Sao Paulo,SP
+cust_276,unique_276,99897,Sao Paulo,PR
+cust_277,unique_277,65539,Curitiba,SP
+cust_278,unique_278,99270,Curitiba,RJ
+cust_279,unique_279,80280,Belo Horizonte,MG
+cust_280,unique_280,71569,Sao Paulo,SP
+cust_281,unique_281,37028,Belo Horizonte,MG
+cust_282,unique_282,71103,Belo Horizonte,SP
+cust_283,unique_283,42264,Sao Paulo,PR
+cust_284,unique_284,15268,Belo Horizonte,PR
+cust_285,unique_285,32006,Rio de Janeiro,MG
+cust_286,unique_286,58008,Belo Horizonte,SP
+cust_287,unique_287,20622,Sao Paulo,RJ
+cust_288,unique_288,63179,Rio de Janeiro,MG
+cust_289,unique_289,75745,Sao Paulo,MG
+cust_290,unique_290,33529,Belo Horizonte,SP
+cust_291,unique_291,63241,Rio de Janeiro,PR
+cust_292,unique_292,12359,Curitiba,PR
+cust_293,unique_293,51780,Belo Horizonte,PR
+cust_294,unique_294,79480,Curitiba,PR
+cust_295,unique_295,13844,Belo Horizonte,MG
+cust_296,unique_296,53930,Curitiba,RJ
+cust_297,unique_297,14285,Sao Paulo,SP
+cust_298,unique_298,26655,Curitiba,MG
+cust_299,unique_299,95210,Belo Horizonte,PR
+cust_300,unique_300,92450,Belo Horizonte,PR
+cust_301,unique_301,81095,Belo Horizonte,SP
+cust_302,unique_302,27553,Rio de Janeiro,PR
+cust_303,unique_303,91323,Curitiba,PR
+cust_304,unique_304,89915,Belo Horizonte,SP
+cust_305,unique_305,82470,Sao Paulo,MG
+cust_306,unique_306,54254,Belo Horizonte,PR
+cust_307,unique_307,32968,Curitiba,RJ
+cust_308,unique_308,63292,Belo Horizonte,SP
+cust_309,unique_309,87345,Belo Horizonte,MG
+cust_310,unique_310,36102,Curitiba,RJ
+cust_311,unique_311,15608,Sao Paulo,SP
+cust_312,unique_312,49108,Belo Horizonte,MG
+cust_313,unique_313,15204,Curitiba,MG
+cust_314,unique_314,21568,Belo Horizonte,RJ
+cust_315,unique_315,71585,Rio de Janeiro,PR
+cust_316,unique_316,54290,Rio de Janeiro,MG
+cust_317,unique_317,12570,Rio de Janeiro,SP
+cust_318,unique_318,97809,Belo Horizonte,SP
+cust_319,unique_319,60645,Rio de Janeiro,MG
+cust_320,unique_320,49349,Belo Horizonte,SP
+cust_321,unique_321,66605,Rio de Janeiro,MG
+cust_322,unique_322,52939,Curitiba,PR
+cust_323,unique_323,34914,Rio de Janeiro,SP
+cust_324,unique_324,23603,Belo Horizonte,SP
+cust_325,unique_325,26449,Curitiba,MG
+cust_326,unique_326,50723,Rio de Janeiro,RJ
+cust_327,unique_327,68522,Curitiba,PR
+cust_328,unique_328,52318,Rio de Janeiro,PR
+cust_329,unique_329,44829,Curitiba,PR
+cust_330,unique_330,24859,Rio de Janeiro,SP
+cust_331,unique_331,26968,Belo Horizonte,SP
+cust_332,unique_332,99199,Belo Horizonte,MG
+cust_333,unique_333,59145,Rio de Janeiro,PR
+cust_334,unique_334,41096,Belo Horizonte,RJ
+cust_335,unique_335,93841,Belo Horizonte,SP
+cust_336,unique_336,81434,Belo Horizonte,SP
+cust_337,unique_337,14008,Rio de Janeiro,RJ
+cust_338,unique_338,65361,Rio de Janeiro,MG
+cust_339,unique_339,23600,Rio de Janeiro,PR
+cust_340,unique_340,93497,Belo Horizonte,MG
+cust_341,unique_341,32644,Belo Horizonte,MG
+cust_342,unique_342,13133,Sao Paulo,PR
+cust_343,unique_343,44651,Sao Paulo,SP
+cust_344,unique_344,82172,Rio de Janeiro,PR
+cust_345,unique_345,93601,Sao Paulo,PR
+cust_346,unique_346,52118,Rio de Janeiro,PR
+cust_347,unique_347,19698,Sao Paulo,RJ
+cust_348,unique_348,15200,Belo Horizonte,MG
+cust_349,unique_349,57392,Belo Horizonte,PR
+cust_350,unique_350,37474,Curitiba,RJ
+cust_351,unique_351,53135,Rio de Janeiro,MG
+cust_352,unique_352,90530,Curitiba,RJ
+cust_353,unique_353,97628,Rio de Janeiro,PR
+cust_354,unique_354,62937,Curitiba,MG
+cust_355,unique_355,32881,Rio de Janeiro,MG
+cust_356,unique_356,82872,Curitiba,MG
+cust_357,unique_357,40486,Curitiba,MG
+cust_358,unique_358,91172,Belo Horizonte,MG
+cust_359,unique_359,14975,Rio de Janeiro,RJ
+cust_360,unique_360,64267,Sao Paulo,SP
+cust_361,unique_361,73745,Sao Paulo,MG
+cust_362,unique_362,33568,Rio de Janeiro,RJ
+cust_363,unique_363,61453,Sao Paulo,SP
+cust_364,unique_364,34679,Rio de Janeiro,PR
+cust_365,unique_365,44099,Curitiba,SP
+cust_366,unique_366,30050,Rio de Janeiro,SP
+cust_367,unique_367,54754,Curitiba,RJ
+cust_368,unique_368,55235,Curitiba,PR
+cust_369,unique_369,35290,Belo Horizonte,RJ
+cust_370,unique_370,94307,Belo Horizonte,PR
+cust_371,unique_371,81397,Belo Horizonte,RJ
+cust_372,unique_372,87551,Belo Horizonte,MG
+cust_373,unique_373,76137,Curitiba,PR
+cust_374,unique_374,29921,Curitiba,MG
+cust_375,unique_375,15342,Belo Horizonte,MG
+cust_376,unique_376,10462,Curitiba,PR
+cust_377,unique_377,37968,Sao Paulo,MG
+cust_378,unique_378,97062,Sao Paulo,MG
+cust_379,unique_379,41654,Belo Horizonte,PR
+cust_380,unique_380,44219,Sao Paulo,PR
+cust_381,unique_381,79860,Sao Paulo,SP
+cust_382,unique_382,63100,Belo Horizonte,RJ
+cust_383,unique_383,54131,Rio de Janeiro,MG
+cust_384,unique_384,54353,Rio de Janeiro,MG
+cust_385,unique_385,20877,Curitiba,RJ
+cust_386,unique_386,93595,Belo Horizonte,SP
+cust_387,unique_387,50034,Belo Horizonte,SP
+cust_388,unique_388,79510,Rio de Janeiro,RJ
+cust_389,unique_389,59648,Curitiba,PR
+cust_390,unique_390,42053,Rio de Janeiro,RJ
+cust_391,unique_391,64730,Belo Horizonte,MG
+cust_392,unique_392,89366,Belo Horizonte,MG
+cust_393,unique_393,16184,Rio de Janeiro,SP
+cust_394,unique_394,35070,Sao Paulo,SP
+cust_395,unique_395,68169,Sao Paulo,RJ
+cust_396,unique_396,32600,Belo Horizonte,RJ
+cust_397,unique_397,32565,Rio de Janeiro,SP
+cust_398,unique_398,62432,Curitiba,RJ
+cust_399,unique_399,51762,Curitiba,RJ
+cust_400,unique_400,60253,Curitiba,RJ
+cust_401,unique_401,49943,Belo Horizonte,MG
+cust_402,unique_402,66391,Rio de Janeiro,MG
+cust_403,unique_403,11807,Rio de Janeiro,SP
+cust_404,unique_404,47138,Belo Horizonte,RJ
+cust_405,unique_405,47229,Curitiba,RJ
+cust_406,unique_406,61216,Sao Paulo,SP
+cust_407,unique_407,43033,Rio de Janeiro,SP
+cust_408,unique_408,60090,Belo Horizonte,PR
+cust_409,unique_409,94340,Sao Paulo,PR
+cust_410,unique_410,82097,Belo Horizonte,RJ
+cust_411,unique_411,87956,Curitiba,RJ
+cust_412,unique_412,35776,Rio de Janeiro,PR
+cust_413,unique_413,52229,Curitiba,SP
+cust_414,unique_414,25643,Curitiba,RJ
+cust_415,unique_415,35005,Rio de Janeiro,MG
+cust_416,unique_416,38127,Belo Horizonte,MG
+cust_417,unique_417,13357,Curitiba,PR
+cust_418,unique_418,62212,Curitiba,SP
+cust_419,unique_419,66215,Rio de Janeiro,RJ
+cust_420,unique_420,67059,Sao Paulo,RJ
+cust_421,unique_421,75992,Curitiba,RJ
+cust_422,unique_422,44614,Sao Paulo,MG
+cust_423,unique_423,58630,Sao Paulo,SP
+cust_424,unique_424,93021,Rio de Janeiro,RJ
+cust_425,unique_425,62219,Sao Paulo,MG
+cust_426,unique_426,81967,Belo Horizonte,MG
+cust_427,unique_427,13854,Rio de Janeiro,MG
+cust_428,unique_428,27784,Belo Horizonte,PR
+cust_429,unique_429,50481,Belo Horizonte,MG
+cust_430,unique_430,71356,Belo Horizonte,SP
+cust_431,unique_431,11840,Sao Paulo,RJ
+cust_432,unique_432,13533,Curitiba,MG
+cust_433,unique_433,27653,Belo Horizonte,MG
+cust_434,unique_434,61129,Belo Horizonte,SP
+cust_435,unique_435,56435,Sao Paulo,MG
+cust_436,unique_436,54659,Rio de Janeiro,MG
+cust_437,unique_437,86772,Rio de Janeiro,MG
+cust_438,unique_438,60114,Curitiba,PR
+cust_439,unique_439,46488,Rio de Janeiro,SP
+cust_440,unique_440,40217,Curitiba,PR
+cust_441,unique_441,55510,Sao Paulo,SP
+cust_442,unique_442,23899,Rio de Janeiro,SP
+cust_443,unique_443,19143,Curitiba,MG
+cust_444,unique_444,14942,Sao Paulo,PR
+cust_445,unique_445,56610,Rio de Janeiro,SP
+cust_446,unique_446,41177,Rio de Janeiro,PR
+cust_447,unique_447,95954,Rio de Janeiro,SP
+cust_448,unique_448,97993,Sao Paulo,PR
+cust_449,unique_449,54046,Belo Horizonte,PR
+cust_450,unique_450,59201,Curitiba,RJ
+cust_451,unique_451,52090,Curitiba,MG
+cust_452,unique_452,90103,Sao Paulo,MG
+cust_453,unique_453,33252,Curitiba,SP
+cust_454,unique_454,84919,Rio de Janeiro,PR
+cust_455,unique_455,25445,Belo Horizonte,SP
+cust_456,unique_456,21111,Curitiba,PR
+cust_457,unique_457,61113,Belo Horizonte,RJ
+cust_458,unique_458,26188,Curitiba,MG
+cust_459,unique_459,36942,Curitiba,MG
+cust_460,unique_460,34835,Sao Paulo,MG
+cust_461,unique_461,41625,Curitiba,SP
+cust_462,unique_462,76092,Belo Horizonte,PR
+cust_463,unique_463,75569,Sao Paulo,SP
+cust_464,unique_464,19289,Rio de Janeiro,RJ
+cust_465,unique_465,65207,Belo Horizonte,PR
+cust_466,unique_466,19655,Belo Horizonte,RJ
+cust_467,unique_467,42857,Belo Horizonte,MG
+cust_468,unique_468,37800,Rio de Janeiro,PR
+cust_469,unique_469,39655,Belo Horizonte,SP
+cust_470,unique_470,31630,Rio de Janeiro,RJ
+cust_471,unique_471,48903,Belo Horizonte,SP
+cust_472,unique_472,96231,Curitiba,SP
+cust_473,unique_473,76311,Belo Horizonte,RJ
+cust_474,unique_474,57979,Curitiba,PR
+cust_475,unique_475,51592,Curitiba,SP
+cust_476,unique_476,16546,Sao Paulo,RJ
+cust_477,unique_477,95400,Belo Horizonte,SP
+cust_478,unique_478,86389,Sao Paulo,PR
+cust_479,unique_479,46606,Rio de Janeiro,PR
+cust_480,unique_480,58885,Rio de Janeiro,PR
+cust_481,unique_481,61695,Rio de Janeiro,MG
+cust_482,unique_482,66550,Curitiba,MG
+cust_483,unique_483,58770,Belo Horizonte,PR
+cust_484,unique_484,15786,Belo Horizonte,SP
+cust_485,unique_485,86053,Sao Paulo,SP
+cust_486,unique_486,53961,Sao Paulo,RJ
+cust_487,unique_487,43618,Rio de Janeiro,RJ
+cust_488,unique_488,19231,Sao Paulo,MG
+cust_489,unique_489,13701,Curitiba,MG
+cust_490,unique_490,83452,Rio de Janeiro,PR
+cust_491,unique_491,12397,Curitiba,SP
+cust_492,unique_492,52010,Rio de Janeiro,RJ
+cust_493,unique_493,84231,Curitiba,PR
+cust_494,unique_494,76893,Rio de Janeiro,PR
+cust_495,unique_495,46764,Belo Horizonte,SP
+cust_496,unique_496,91357,Belo Horizonte,PR
+cust_497,unique_497,90956,Belo Horizonte,MG
+cust_498,unique_498,13497,Curitiba,MG
+cust_499,unique_499,23403,Sao Paulo,MG
+cust_500,unique_500,61204,Rio de Janeiro,MG
+cust_501,unique_501,66057,Rio de Janeiro,RJ
+cust_502,unique_502,42511,Curitiba,PR
+cust_503,unique_503,54176,Rio de Janeiro,SP
+cust_504,unique_504,51581,Rio de Janeiro,MG
+cust_505,unique_505,45563,Belo Horizonte,MG
+cust_506,unique_506,89525,Belo Horizonte,SP
+cust_507,unique_507,97523,Curitiba,RJ
+cust_508,unique_508,71410,Sao Paulo,PR
+cust_509,unique_509,88585,Curitiba,SP
+cust_510,unique_510,68925,Rio de Janeiro,RJ
+cust_511,unique_511,92254,Belo Horizonte,MG
+cust_512,unique_512,94297,Rio de Janeiro,SP
+cust_513,unique_513,41286,Sao Paulo,PR
+cust_514,unique_514,72971,Curitiba,RJ
+cust_515,unique_515,77789,Rio de Janeiro,MG
+cust_516,unique_516,95862,Rio de Janeiro,PR
+cust_517,unique_517,31699,Curitiba,PR
+cust_518,unique_518,59042,Belo Horizonte,SP
+cust_519,unique_519,40536,Curitiba,RJ
+cust_520,unique_520,24923,Rio de Janeiro,PR
+cust_521,unique_521,75151,Belo Horizonte,SP
+cust_522,unique_522,52540,Rio de Janeiro,RJ
+cust_523,unique_523,73199,Belo Horizonte,SP
+cust_524,unique_524,38802,Sao Paulo,RJ
+cust_525,unique_525,79738,Belo Horizonte,PR
+cust_526,unique_526,86259,Belo Horizonte,RJ
+cust_527,unique_527,79914,Curitiba,PR
+cust_528,unique_528,14245,Rio de Janeiro,PR
+cust_529,unique_529,49857,Curitiba,PR
+cust_530,unique_530,95795,Curitiba,SP
+cust_531,unique_531,38138,Rio de Janeiro,RJ
+cust_532,unique_532,91571,Rio de Janeiro,RJ
+cust_533,unique_533,40093,Curitiba,RJ
+cust_534,unique_534,91326,Curitiba,MG
+cust_535,unique_535,89518,Belo Horizonte,MG
+cust_536,unique_536,24031,Sao Paulo,MG
+cust_537,unique_537,10749,Curitiba,SP
+cust_538,unique_538,26785,Rio de Janeiro,RJ
+cust_539,unique_539,65806,Belo Horizonte,RJ
+cust_540,unique_540,20776,Sao Paulo,SP
+cust_541,unique_541,62281,Sao Paulo,PR
+cust_542,unique_542,37043,Curitiba,PR
+cust_543,unique_543,67881,Belo Horizonte,PR
+cust_544,unique_544,20645,Rio de Janeiro,RJ
+cust_545,unique_545,78180,Rio de Janeiro,SP
+cust_546,unique_546,23966,Belo Horizonte,SP
+cust_547,unique_547,18539,Sao Paulo,MG
+cust_548,unique_548,25501,Sao Paulo,MG
+cust_549,unique_549,87566,Sao Paulo,PR
+cust_550,unique_550,50501,Rio de Janeiro,RJ
+cust_551,unique_551,50174,Sao Paulo,MG
+cust_552,unique_552,88854,Belo Horizonte,RJ
+cust_553,unique_553,72959,Curitiba,SP
+cust_554,unique_554,28126,Curitiba,SP
+cust_555,unique_555,59873,Sao Paulo,RJ
+cust_556,unique_556,64054,Sao Paulo,RJ
+cust_557,unique_557,96545,Belo Horizonte,PR
+cust_558,unique_558,70176,Sao Paulo,SP
+cust_559,unique_559,44613,Curitiba,MG
+cust_560,unique_560,49280,Sao Paulo,RJ
+cust_561,unique_561,74839,Curitiba,RJ
+cust_562,unique_562,74052,Sao Paulo,RJ
+cust_563,unique_563,56338,Sao Paulo,SP
+cust_564,unique_564,95387,Curitiba,SP
+cust_565,unique_565,30068,Curitiba,PR
+cust_566,unique_566,95328,Sao Paulo,PR
+cust_567,unique_567,10801,Curitiba,RJ
+cust_568,unique_568,80156,Rio de Janeiro,MG
+cust_569,unique_569,90544,Belo Horizonte,RJ
+cust_570,unique_570,85504,Curitiba,SP
+cust_571,unique_571,80772,Sao Paulo,SP
+cust_572,unique_572,44718,Rio de Janeiro,PR
+cust_573,unique_573,61133,Sao Paulo,MG
+cust_574,unique_574,82571,Rio de Janeiro,PR
+cust_575,unique_575,17010,Rio de Janeiro,RJ
+cust_576,unique_576,59729,Curitiba,PR
+cust_577,unique_577,88456,Sao Paulo,PR
+cust_578,unique_578,58952,Sao Paulo,SP
+cust_579,unique_579,91537,Rio de Janeiro,SP
+cust_580,unique_580,36040,Belo Horizonte,SP
+cust_581,unique_581,86974,Rio de Janeiro,RJ
+cust_582,unique_582,48221,Belo Horizonte,SP
+cust_583,unique_583,49217,Rio de Janeiro,SP
+cust_584,unique_584,78604,Belo Horizonte,PR
+cust_585,unique_585,71164,Belo Horizonte,RJ
+cust_586,unique_586,71964,Curitiba,SP
+cust_587,unique_587,47459,Rio de Janeiro,RJ
+cust_588,unique_588,93277,Rio de Janeiro,RJ
+cust_589,unique_589,21031,Rio de Janeiro,PR
+cust_590,unique_590,27374,Curitiba,PR
+cust_591,unique_591,29599,Rio de Janeiro,PR
+cust_592,unique_592,24097,Sao Paulo,RJ
+cust_593,unique_593,94877,Sao Paulo,RJ
+cust_594,unique_594,41363,Belo Horizonte,PR
+cust_595,unique_595,15781,Belo Horizonte,PR
+cust_596,unique_596,28609,Curitiba,SP
+cust_597,unique_597,90879,Belo Horizonte,RJ
+cust_598,unique_598,98376,Belo Horizonte,MG
+cust_599,unique_599,19132,Sao Paulo,PR
+cust_600,unique_600,53011,Curitiba,RJ
+cust_601,unique_601,57304,Sao Paulo,PR
+cust_602,unique_602,53364,Sao Paulo,MG
+cust_603,unique_603,62529,Curitiba,MG
+cust_604,unique_604,35863,Curitiba,MG
+cust_605,unique_605,87508,Curitiba,RJ
+cust_606,unique_606,47252,Curitiba,PR
+cust_607,unique_607,51714,Curitiba,MG
+cust_608,unique_608,40152,Sao Paulo,PR
+cust_609,unique_609,41529,Rio de Janeiro,RJ
+cust_610,unique_610,98235,Sao Paulo,SP
+cust_611,unique_611,89721,Curitiba,SP
+cust_612,unique_612,71414,Rio de Janeiro,MG
+cust_613,unique_613,82300,Curitiba,SP
+cust_614,unique_614,66423,Belo Horizonte,MG
+cust_615,unique_615,29267,Curitiba,RJ
+cust_616,unique_616,56415,Belo Horizonte,PR
+cust_617,unique_617,52361,Rio de Janeiro,MG
+cust_618,unique_618,97955,Sao Paulo,PR
+cust_619,unique_619,81902,Rio de Janeiro,PR
+cust_620,unique_620,60730,Belo Horizonte,SP
+cust_621,unique_621,79076,Curitiba,RJ
+cust_622,unique_622,12174,Curitiba,SP
+cust_623,unique_623,61916,Sao Paulo,SP
+cust_624,unique_624,80615,Curitiba,MG
+cust_625,unique_625,13187,Rio de Janeiro,RJ
+cust_626,unique_626,89656,Sao Paulo,MG
+cust_627,unique_627,71056,Sao Paulo,PR
+cust_628,unique_628,69574,Sao Paulo,MG
+cust_629,unique_629,95285,Sao Paulo,SP
+cust_630,unique_630,73713,Belo Horizonte,PR
+cust_631,unique_631,16596,Sao Paulo,SP
+cust_632,unique_632,92260,Rio de Janeiro,SP
+cust_633,unique_633,29457,Belo Horizonte,RJ
+cust_634,unique_634,48744,Sao Paulo,SP
+cust_635,unique_635,31553,Belo Horizonte,MG
+cust_636,unique_636,13503,Sao Paulo,SP
+cust_637,unique_637,65759,Sao Paulo,PR
+cust_638,unique_638,48916,Sao Paulo,MG
+cust_639,unique_639,53513,Curitiba,MG
+cust_640,unique_640,37536,Sao Paulo,SP
+cust_641,unique_641,33809,Belo Horizonte,PR
+cust_642,unique_642,31116,Rio de Janeiro,PR
+cust_643,unique_643,63657,Belo Horizonte,PR
+cust_644,unique_644,16368,Sao Paulo,SP
+cust_645,unique_645,10233,Rio de Janeiro,MG
+cust_646,unique_646,71363,Rio de Janeiro,PR
+cust_647,unique_647,95703,Curitiba,SP
+cust_648,unique_648,73039,Curitiba,PR
+cust_649,unique_649,24706,Belo Horizonte,MG
+cust_650,unique_650,35816,Belo Horizonte,RJ
+cust_651,unique_651,66484,Curitiba,MG
+cust_652,unique_652,90503,Sao Paulo,RJ
+cust_653,unique_653,89322,Curitiba,PR
+cust_654,unique_654,81953,Curitiba,MG
+cust_655,unique_655,93577,Sao Paulo,PR
+cust_656,unique_656,87565,Curitiba,RJ
+cust_657,unique_657,79604,Curitiba,RJ
+cust_658,unique_658,12135,Rio de Janeiro,RJ
+cust_659,unique_659,19991,Rio de Janeiro,RJ
+cust_660,unique_660,15323,Belo Horizonte,MG
+cust_661,unique_661,84093,Sao Paulo,MG
+cust_662,unique_662,68898,Curitiba,PR
+cust_663,unique_663,57706,Sao Paulo,RJ
+cust_664,unique_664,95360,Curitiba,RJ
+cust_665,unique_665,65369,Belo Horizonte,SP
+cust_666,unique_666,84117,Sao Paulo,MG
+cust_667,unique_667,53642,Rio de Janeiro,RJ
+cust_668,unique_668,44739,Sao Paulo,RJ
+cust_669,unique_669,53980,Curitiba,MG
+cust_670,unique_670,13085,Curitiba,RJ
+cust_671,unique_671,74941,Curitiba,PR
+cust_672,unique_672,18498,Curitiba,RJ
+cust_673,unique_673,76452,Sao Paulo,SP
+cust_674,unique_674,43243,Rio de Janeiro,MG
+cust_675,unique_675,22492,Rio de Janeiro,MG
+cust_676,unique_676,94432,Rio de Janeiro,MG
+cust_677,unique_677,49845,Rio de Janeiro,RJ
+cust_678,unique_678,13279,Belo Horizonte,SP
+cust_679,unique_679,96546,Belo Horizonte,RJ
+cust_680,unique_680,57794,Belo Horizonte,SP
+cust_681,unique_681,74613,Curitiba,MG
+cust_682,unique_682,33343,Curitiba,PR
+cust_683,unique_683,56489,Belo Horizonte,RJ
+cust_684,unique_684,49406,Belo Horizonte,PR
+cust_685,unique_685,86407,Belo Horizonte,PR
+cust_686,unique_686,44115,Rio de Janeiro,RJ
+cust_687,unique_687,35498,Belo Horizonte,MG
+cust_688,unique_688,50214,Rio de Janeiro,RJ
+cust_689,unique_689,26660,Sao Paulo,PR
+cust_690,unique_690,28939,Curitiba,PR
+cust_691,unique_691,90028,Sao Paulo,PR
+cust_692,unique_692,43833,Rio de Janeiro,RJ
+cust_693,unique_693,19514,Sao Paulo,MG
+cust_694,unique_694,55308,Rio de Janeiro,PR
+cust_695,unique_695,81823,Belo Horizonte,MG
+cust_696,unique_696,35418,Sao Paulo,RJ
+cust_697,unique_697,63956,Belo Horizonte,PR
+cust_698,unique_698,14692,Rio de Janeiro,RJ
+cust_699,unique_699,25119,Belo Horizonte,SP
+cust_700,unique_700,95707,Rio de Janeiro,SP
+cust_701,unique_701,18024,Sao Paulo,MG
+cust_702,unique_702,97372,Curitiba,SP
+cust_703,unique_703,67851,Curitiba,PR
+cust_704,unique_704,66759,Curitiba,MG
+cust_705,unique_705,63271,Belo Horizonte,PR
+cust_706,unique_706,65969,Rio de Janeiro,SP
+cust_707,unique_707,92949,Belo Horizonte,RJ
+cust_708,unique_708,92206,Curitiba,PR
+cust_709,unique_709,79194,Curitiba,RJ
+cust_710,unique_710,98957,Belo Horizonte,MG
+cust_711,unique_711,32356,Sao Paulo,MG
+cust_712,unique_712,39937,Rio de Janeiro,SP
+cust_713,unique_713,13483,Rio de Janeiro,MG
+cust_714,unique_714,76689,Sao Paulo,PR
+cust_715,unique_715,81360,Belo Horizonte,MG
+cust_716,unique_716,25154,Sao Paulo,PR
+cust_717,unique_717,29523,Curitiba,SP
+cust_718,unique_718,24032,Curitiba,MG
+cust_719,unique_719,88904,Curitiba,RJ
+cust_720,unique_720,73339,Curitiba,MG
+cust_721,unique_721,28657,Sao Paulo,RJ
+cust_722,unique_722,75093,Sao Paulo,PR
+cust_723,unique_723,50530,Rio de Janeiro,SP
+cust_724,unique_724,12143,Sao Paulo,PR
+cust_725,unique_725,58690,Belo Horizonte,MG
+cust_726,unique_726,70748,Rio de Janeiro,RJ
+cust_727,unique_727,16003,Rio de Janeiro,PR
+cust_728,unique_728,66580,Sao Paulo,MG
+cust_729,unique_729,62294,Sao Paulo,SP
+cust_730,unique_730,95923,Rio de Janeiro,MG
+cust_731,unique_731,89681,Curitiba,SP
+cust_732,unique_732,68214,Rio de Janeiro,PR
+cust_733,unique_733,76431,Sao Paulo,SP
+cust_734,unique_734,66551,Curitiba,SP
+cust_735,unique_735,20973,Curitiba,SP
+cust_736,unique_736,38940,Curitiba,MG
+cust_737,unique_737,93678,Sao Paulo,MG
+cust_738,unique_738,75063,Sao Paulo,PR
+cust_739,unique_739,30799,Belo Horizonte,RJ
+cust_740,unique_740,79075,Sao Paulo,PR
+cust_741,unique_741,98342,Curitiba,SP
+cust_742,unique_742,49108,Rio de Janeiro,PR
+cust_743,unique_743,83847,Belo Horizonte,MG
+cust_744,unique_744,18898,Sao Paulo,SP
+cust_745,unique_745,32201,Belo Horizonte,RJ
+cust_746,unique_746,41214,Sao Paulo,MG
+cust_747,unique_747,63491,Rio de Janeiro,SP
+cust_748,unique_748,26793,Curitiba,MG
+cust_749,unique_749,71019,Curitiba,SP
+cust_750,unique_750,30513,Curitiba,SP
+cust_751,unique_751,18442,Sao Paulo,RJ
+cust_752,unique_752,47279,Belo Horizonte,PR
+cust_753,unique_753,70157,Belo Horizonte,MG
+cust_754,unique_754,99785,Sao Paulo,MG
+cust_755,unique_755,61571,Rio de Janeiro,MG
+cust_756,unique_756,31828,Curitiba,MG
+cust_757,unique_757,21456,Rio de Janeiro,SP
+cust_758,unique_758,94206,Rio de Janeiro,RJ
+cust_759,unique_759,54143,Rio de Janeiro,RJ
+cust_760,unique_760,77031,Curitiba,RJ
+cust_761,unique_761,62673,Sao Paulo,SP
+cust_762,unique_762,62318,Sao Paulo,PR
+cust_763,unique_763,25725,Curitiba,MG
+cust_764,unique_764,72722,Curitiba,RJ
+cust_765,unique_765,41125,Rio de Janeiro,MG
+cust_766,unique_766,97115,Rio de Janeiro,MG
+cust_767,unique_767,96230,Belo Horizonte,RJ
+cust_768,unique_768,83455,Rio de Janeiro,MG
+cust_769,unique_769,85827,Sao Paulo,RJ
+cust_770,unique_770,41362,Sao Paulo,MG
+cust_771,unique_771,80997,Belo Horizonte,PR
+cust_772,unique_772,97202,Sao Paulo,RJ
+cust_773,unique_773,68694,Curitiba,SP
+cust_774,unique_774,34158,Curitiba,MG
+cust_775,unique_775,30142,Curitiba,MG
+cust_776,unique_776,65781,Rio de Janeiro,RJ
+cust_777,unique_777,47613,Curitiba,SP
+cust_778,unique_778,39200,Rio de Janeiro,PR
+cust_779,unique_779,87130,Belo Horizonte,PR
+cust_780,unique_780,18495,Rio de Janeiro,MG
+cust_781,unique_781,19717,Belo Horizonte,RJ
+cust_782,unique_782,83168,Curitiba,RJ
+cust_783,unique_783,50638,Curitiba,RJ
+cust_784,unique_784,10409,Belo Horizonte,SP
+cust_785,unique_785,32661,Rio de Janeiro,SP
+cust_786,unique_786,58972,Curitiba,SP
+cust_787,unique_787,53341,Sao Paulo,SP
+cust_788,unique_788,95324,Curitiba,PR
+cust_789,unique_789,63088,Rio de Janeiro,PR
+cust_790,unique_790,91346,Curitiba,SP
+cust_791,unique_791,17592,Rio de Janeiro,MG
+cust_792,unique_792,37856,Belo Horizonte,SP
+cust_793,unique_793,35007,Sao Paulo,PR
+cust_794,unique_794,38559,Curitiba,MG
+cust_795,unique_795,31464,Curitiba,MG
+cust_796,unique_796,29834,Sao Paulo,MG
+cust_797,unique_797,87475,Belo Horizonte,PR
+cust_798,unique_798,42831,Rio de Janeiro,MG
+cust_799,unique_799,69495,Curitiba,RJ
